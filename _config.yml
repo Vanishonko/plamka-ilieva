@@ -1,69 +1,63 @@
-# Set theme
-theme: alembic-jekyll-theme
-
-
-# File excludes
-exclude:
-- README.md
-- Gemfile
-- Gemfile.lock
-- netlify.toml
-
-include:
-- pics
-- css/custom.css
-
-# Set plugins
-plugins:
-- jekyll-sitemap
-- jekyll-mentions
-- jekyll-paginate
-- jekyll-seo-tag
-- jekyll-redirect-from
-- jekyll-feed
-- jekyll-commonmark
-- jekyll-include-cache
-- jemoji
-
 # Site settings
-url: 'https://plamka-ilieva.com'
-baseurl: ''
-title: 'Plamka Ilieva'
-description: 'Център за професионално обучение към „ИТИ – Пламка Георгиева” – гр. Монтана'
+title: "Пламка Илиева"
+description: "Център за професионално обучение към „ИТИ – Пламка Георгиева“ – гр. Монтана"
+url: "https://plamka-ilieva.com"
+baseurl: ""
+lang: bg
+encoding: utf-8
 permalink: pretty
 logo: "/pics/logo.png"
-encoding: utf-8
+image: "/pics/og.jpg"
 
-# Pagination
-paginate: 5
-paginate_path: blog/page:num
+# Facts used across the site (single source of truth)
+founded: 1998
+license: "№ 200412173"
+license_authority: "НАПОО"
+phone: "+359 89 853 7438"
+phone_href: "+359898537438"
+email: "pl.ilieva@abv.bg"
+address:
+  street: "ул. „22 Септември“ 56"
+  locality: "Монтана"
+  country: "BG"
 
 # Header nav
 navigation_header:
-- title: Начало
-  url: /
-- title: За нас
-  url: /about/
-- title: Курсове
-  url: /courses/
-- title: Ваучерно обучение
-  url: /voucher-training/
-- title: Галерия
-  url: /gallery/
-- title: Контакти
-  url: /contact/
+  - title: Начало
+    url: /
+  - title: За нас
+    url: /about/
+  - title: Курсове
+    url: /courses/
+  - title: Ваучерно обучение
+    url: /voucher-training/
+  - title: Галерия
+    url: /gallery/
+  - title: Контакти
+    url: /contact/
 
-# Footer nav
-navigation_footer:
-- title: 
-  url: /
+# Build settings
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - netlify.toml
+  - _originals
+  - .tool
+  - .gems
+  - .home
+  - .preview
+  - node_modules
+  - vendor
 
-# Collection settings
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
       type: "pages"
     values:
-      layout: page # Set the default layout for pages
+      layout: "page"
+      image: "/pics/og.jpg"

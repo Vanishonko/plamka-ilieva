@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<section class="page-head">
+  <div class="container page-head__inner">
+    <div class="page-head__text">
+      {%- if page.eyebrow %}
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      {%- endif %}
+      <h1 class="page-head__title">{{ page.title }}</h1>
+      {%- if page.lead %}
+      <p class="page-head__lead">{{ page.lead }}</p>
+      {%- endif %}
+    </div>
+
+    {%- if page.aside == "facts" %}
+    {% include facts-card.html %}
+    {%- endif %}
+
+    {%- if page.hero_stat %}
+    <p class="page-head__stat" aria-hidden="true">
+      <span class="page-head__stat-value">{{ page.hero_stat.value }}</span>
+      <span class="page-head__stat-label">{{ page.hero_stat.label }}</span>
+    </p>
+    {%- endif %}
+  </div>
+</section>
+
+<div class="page-body">
+  <div class="container">
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+</div>
+
+{%- unless page.cta == false %}
+{% include cta-contact.html %}
+{%- endunless %}

@@ -1,0 +1,34 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <p class="site-footer__wordmark">Пламка Илиева</p>
+        <p class="site-footer__description">Център за професионално обучение към „ИТИ – Пламка Георгиева“ – гр. Монтана</p>
+        <p class="site-footer__license">Лиценз от {{ site.license_authority }} {{ site.license }}</p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Навигация в подножието">
+        <h2 class="site-footer__heading">Навигация</h2>
+        <ul>
+          {%- for item in site.navigation_header %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__heading">Контакти</h2>
+        <ul class="site-footer__contact">
+          <li><a href="tel:{{ site.phone_href }}">{% include icon.html name="phone" %}<span>{{ site.phone }}</span></a></li>
+          <li><a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}<span>{{ site.email }}</span></a></li>
+          <li><span>{% include icon.html name="pin" %}<span>{{ site.address.street }}<br>{{ site.address.locality }}</span></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© {{ site.time | date: "%Y" }} Пламка Илиева</p>
+      <a class="site-footer__top-link" href="#top">Нагоре {% include icon.html name="arrow-up" %}</a>
+    </div>
+  </div>
+</footer>

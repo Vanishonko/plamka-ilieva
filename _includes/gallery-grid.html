@@ -1,0 +1,7 @@
+<div class="gallery-grid">
+  {%- for item in site.data.gallery %}
+  <a class="gallery-item" href="{{ item.image | relative_url }}" data-lightbox data-index="{{ forloop.index0 }}" data-full="{{ item.image | relative_url }}" data-alt="{{ item.alt }}" aria-label="Отворете снимка {{ forloop.index }} от {{ site.data.gallery.size }}: {{ item.alt }}">
+    <img src="{{ item.thumb | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy" decoding="async">
+  </a>
+  {%- endfor %}
+</div>

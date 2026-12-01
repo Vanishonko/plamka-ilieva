@@ -1,0 +1,67 @@
+---
+layout: default
+---
+<section class="page-head page-head--compact">
+  <div class="container page-head__inner">
+    <div class="page-head__text">
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1 class="page-head__title">{{ page.title }}</h1>
+      <p class="page-head__lead">{{ page.lead }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" aria-labelledby="contact-details-title">
+  <div class="container contact__grid">
+    <div class="contact-card">
+      <p class="eyebrow eyebrow--light">Данни за връзка</p>
+      <p class="contact-card__label">Лице за контакт</p>
+      <h2 class="contact-card__name" id="contact-details-title">Пламка Илиева</h2>
+      <p class="contact-card__org">Център за професионално обучение</p>
+
+      <ul class="contact-list">
+        <li class="contact-list__item">
+          <span class="contact-list__icon">{% include icon.html name="phone" %}</span>
+          <div>
+            <p class="contact-list__label">Телефон</p>
+            <p class="contact-list__value"><a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
+          </div>
+        </li>
+        <li class="contact-list__item">
+          <span class="contact-list__icon">{% include icon.html name="mail" %}</span>
+          <div>
+            <p class="contact-list__label">Имейл</p>
+            <p class="contact-list__value"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+          </div>
+        </li>
+        <li class="contact-list__item">
+          <span class="contact-list__icon">{% include icon.html name="pin" %}</span>
+          <div>
+            <p class="contact-list__label">Адрес</p>
+            <p class="contact-list__value">{{ site.address.street }}<br>{{ site.address.locality }}</p>
+          </div>
+        </li>
+        <li class="contact-list__item">
+          <span class="contact-list__icon">{% include icon.html name="certificate" %}</span>
+          <div>
+            <p class="contact-list__label">Лиценз</p>
+            <p class="contact-list__value">{{ site.license }} от {{ site.license_authority }}</p>
+          </div>
+        </li>
+      </ul>
+
+      {%- assign map_query = site.address.locality | append: ", " | append: site.address.street %}
+      <a class="contact-card__map" href="https://www.google.com/maps/search/?api=1&amp;query={{ map_query | uri_escape }}" target="_blank" rel="noopener">
+        <span>Отворете адреса в Google Maps</span>
+        {% include icon.html name="arrow-up-right" %}
+      </a>
+    </div>
+
+    <div class="contact-form-card">
+      <p class="eyebrow">Форма за контакт</p>
+      <h2 class="contact-form-card__title">Изпратете запитване</h2>
+      <p class="contact-form-card__text">Можете да ни пишете чрез формата по-долу.</p>
+      {% include contact-form.html %}
+    </div>
+  </div>
+</section>

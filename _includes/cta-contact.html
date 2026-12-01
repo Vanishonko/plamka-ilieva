@@ -1,0 +1,21 @@
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-band__inner">
+    <div class="cta-band__intro">
+      <p class="eyebrow eyebrow--light">Контакти</p>
+      <h2 class="cta-band__title" id="cta-title">Свържете се с нас</h2>
+      <p class="cta-band__text">По телефон, имейл или чрез формата за запитване.</p>
+    </div>
+
+    <div class="cta-band__details">
+      <a class="cta-band__phone" href="tel:{{ site.phone_href }}">{{ site.phone }}</a>
+      <a class="cta-band__email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <div class="cta-band__bottom">
+        <a class="btn btn--light" href="{{ '/contact/' | relative_url }}">Изпратете запитване</a>
+        <p class="cta-band__address">
+          {% include icon.html name="pin" %}
+          <span>{{ site.address.street }}, {{ site.address.locality }}</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
