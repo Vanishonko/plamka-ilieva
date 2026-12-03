@@ -1,2 +1,12 @@
 .jekyll-cache/
 _site/
+.DS_Store
+.gems/
+.home/
+.tool/
+.preview/
+node_modules/
+vendor/
+
+.bundle/
+.jekyll-metadata

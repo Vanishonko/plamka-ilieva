@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<section class="page-head page-head--compact">
+  <div class="container page-head__inner">
+    <div class="page-head__text">
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1 class="page-head__title">{{ page.title }}</h1>
+      <p class="page-head__lead">{{ page.lead }}</p>
+    </div>
+    <p class="page-head__stat" aria-hidden="true">
+      <span class="page-head__stat-value">{{ site.data.gallery.size }}</span>
+      <span class="page-head__stat-label">снимки</span>
+    </p>
+  </div>
+</section>
+
+<section class="gallery-section" aria-label="Снимки от обученията">
+  <div class="container container--wide">
+    <p class="gallery-hint">Изберете снимка, за да я разгледате в по-голям размер.</p>
+    {% include gallery-grid.html %}
+  </div>
+</section>
+
+{% include cta-contact.html %}
+
+<dialog class="lightbox" data-lightbox-dialog aria-label="Преглед на снимка">
+  <div class="lightbox__inner">
+    <div class="lightbox__top">
+      <p class="lightbox__counter" data-lightbox-counter aria-hidden="true"></p>
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="Затворете прегледа">
+        {% include icon.html name="close" %}
+      </button>
+    </div>
+    <div class="lightbox__stage">
+      <button class="lightbox__arrow lightbox__arrow--prev" type="button" data-lightbox-prev aria-label="Предишна снимка">
+        {% include icon.html name="chevron-left" %}
+      </button>
+      <img class="lightbox__image" data-lightbox-image alt="">
+      <button class="lightbox__arrow lightbox__arrow--next" type="button" data-lightbox-next aria-label="Следваща снимка">
+        {% include icon.html name="chevron-right" %}
+      </button>
+    </div>
+    <p class="lightbox__caption" data-lightbox-caption aria-live="polite"></p>
+  </div>
+</dialog>

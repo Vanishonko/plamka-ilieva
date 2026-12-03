@@ -1,0 +1,31 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f2e9">
+{% seo %}
+{%- if page.noindex %}
+<meta name="robots" content="noindex, follow">
+{%- endif %}
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": {{ "Център за професионално обучение към „ИТИ – Пламка Георгиева“" | jsonify }},
+  "alternateName": {{ site.title | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "logo": {{ site.url | append: site.logo | jsonify }},
+  "image": {{ site.url | append: site.image | jsonify }},
+  "telephone": {{ site.phone_href | jsonify }},
+  "email": {{ site.email | jsonify }},
+  "foundingDate": {{ site.founded | append: "" | jsonify }},
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ site.address.street | jsonify }},
+    "addressLocality": {{ site.address.locality | jsonify }},
+    "addressCountry": {{ site.address.country | jsonify }}
+  }
+}
+</script>

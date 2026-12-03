@@ -1,0 +1,12 @@
+<ul class="advantage-grid wide">
+  {%- for advantage in site.data.advantages %}
+  <li class="advantage">
+    <div class="advantage__top">
+      <span class="advantage__icon">{% include icon.html name=advantage.icon %}</span>
+      <span class="advantage__num" aria-hidden="true">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
+    </div>
+    <h3 class="advantage__title">{{ advantage.title }}</h3>
+    <p class="advantage__text">{{ advantage.text }}</p>
+  </li>
+  {%- endfor %}
+</ul>

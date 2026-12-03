@@ -1,0 +1,8 @@
+<ol class="course-grid wide">
+  {%- for course in site.data.courses %}
+  <li class="course-grid__item">
+    <span class="course-grid__num" aria-hidden="true">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
+    <span class="course-grid__name">{{ course }}</span>
+  </li>
+  {%- endfor %}
+</ol>

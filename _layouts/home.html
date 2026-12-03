@@ -1,0 +1,170 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="eyebrow">Монтана · от {{ site.founded }} година</p>
+      <h1 class="hero__title" id="hero-title">Център за<br>професионално<br>обучение</h1>
+      <p class="hero__sub">към „ИТИ – Пламка Георгиева“, гр. Монтана</p>
+      <p class="hero__lead">С нас Вие избирате не само желан курс за обучение, но и нова икономическа култура, мисъл и знания, съвременно професионално образование.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="{{ '/courses/' | relative_url }}">
+          <span>Разгледайте курсовете</span>
+          {% include icon.html name="arrow-right" %}
+        </a>
+        <a class="btn btn--ghost" href="{{ '/contact/' | relative_url }}">Свържете се</a>
+      </div>
+    </div>
+
+    <figure class="hero__media">
+      <div class="hero__arch">
+        <img src="{{ '/pics/hero.jpg' | relative_url }}" alt="Хора в учебна зала" width="1200" height="1600" fetchpriority="high">
+      </div>
+      <div class="hero__badge">
+        <div class="hero__badge-row">
+          <strong>20</strong>
+          <span>специалности</span>
+        </div>
+        <div class="hero__badge-row">
+          <strong>над 20</strong>
+          <span>преподаватели</span>
+        </div>
+      </div>
+      <figcaption class="hero__caption">От обученията на Центъра</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="facts" aria-label="Центърът накратко">
+  <div class="container facts__grid">
+    <div class="fact">
+      <span class="fact__value">{{ site.founded }}</span>
+      <span class="fact__label">година на основаване</span>
+    </div>
+    <div class="fact">
+      <span class="fact__value">20</span>
+      <span class="fact__label">специалности</span>
+    </div>
+    <div class="fact">
+      <span class="fact__value">над 20</span>
+      <span class="fact__label">преподаватели</span>
+    </div>
+    <div class="fact">
+      <span class="fact__value">№ 200412173</span>
+      <span class="fact__label">лиценз от НАПОО</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--intro" aria-labelledby="intro-title">
+  <div class="container intro__grid">
+    <div class="intro__head">
+      <p class="eyebrow">За нас</p>
+      <h2 class="display" id="intro-title">Ние вярваме, че най-добрата инвестиция е тази в усвояването на професия.</h2>
+      <a class="link-arrow" href="{{ '/about/' | relative_url }}">
+        <span>Повече за Центъра</span>
+        {% include icon.html name="arrow-right" %}
+      </a>
+    </div>
+    <div class="intro__body">
+      <p>Центърът за професионално обучение е създаден през {{ site.founded }} г. като самостоятелно специализирано звено за обучение на заети и безработни лица. Притежава лицензия от {{ site.license_authority }} {{ site.license }}.</p>
+      <p>Нашата мисия е осигуряване на съвременно професионално обучение и ключови компетенции, съобразени с новите европейски изисквания.</p>
+      <p>Дългогодишната ни история и богат опит ни позволяват постоянно да обновяваме и надграждаме знанията и уменията на обучаемите.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" aria-labelledby="advantages-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__title">
+        <p class="eyebrow">Предимства</p>
+        <h2 id="advantages-title">Нашите предимства</h2>
+      </div>
+      <p class="section-head__text">Дългогодишната ни история и богат опит ни позволяват постоянно да обновяваме и надграждаме знанията и уменията на обучаемите.</p>
+    </div>
+    {% include advantages.html %}
+  </div>
+</section>
+
+<section class="interlude" aria-labelledby="interlude-title">
+  <div class="container interlude__grid">
+    <figure class="interlude__media">
+      <img src="{{ '/pics/IMG_0237.JPG' | relative_url }}" alt="Група в професионална кухня" width="1600" height="1067" loading="lazy">
+      <figcaption>От обученията</figcaption>
+    </figure>
+    <div class="interlude__body">
+      <p class="eyebrow">Резултат</p>
+      <h2 class="interlude__statement" id="interlude-title">Обучените успешно се реализират на пазара на труда, стартират собствен бизнес или постигат кариерно израстване.</h2>
+      <a class="link-arrow" href="{{ '/courses/' | relative_url }}">
+        <span>Вижте курсовете</span>
+        {% include icon.html name="arrow-right" %}
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink courses-section" aria-labelledby="courses-title">
+  <div class="container">
+    <div class="section-head section-head--light">
+      <div class="section-head__title">
+        <p class="eyebrow eyebrow--light">Обучение</p>
+        <h2 id="courses-title">20 специалности</h2>
+      </div>
+      <div class="section-head__aside">
+        <p>Центърът за професионално обучение предлага професионални курсове по 20 специалности, съгласно Списъка на професиите за професионално образование и обучение.</p>
+        <a class="link-arrow link-arrow--light" href="{{ '/courses/' | relative_url }}">
+          <span>Курсове и преподаватели</span>
+          {% include icon.html name="arrow-right" %}
+        </a>
+      </div>
+    </div>
+    {% include course-grid.html %}
+  </div>
+</section>
+
+<section class="section voucher-section" aria-labelledby="voucher-title">
+  <div class="container">
+    <div class="voucher-card">
+      <div class="voucher-card__intro">
+        <p class="eyebrow">Финансиране</p>
+        <h2 id="voucher-title">Обучение с ваучери</h2>
+        <p>ЦПО към „ИТИ – Пламка Георгиева“ – Монтана ще обучава заети и безработни лица с ваучери по лицензираните професии по:</p>
+        <a class="btn btn--primary" href="{{ '/voucher-training/' | relative_url }}">
+          <span>Вижте графика</span>
+          {% include icon.html name="arrow-right" %}
+        </a>
+      </div>
+      <div class="voucher-card__programs">
+        <p class="voucher-card__label">Програми и фондове</p>
+        {% include programs.html %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery-preview" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__title">
+        <p class="eyebrow">Галерия</p>
+        <h2 id="gallery-title">От обученията</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/gallery/' | relative_url }}">
+        <span>Всички снимки</span>
+        {% include icon.html name="arrow-right" %}
+      </a>
+    </div>
+    <div class="gallery-preview__grid">
+      {%- assign featured = site.data.gallery | where: "featured", true %}
+      {%- for item in featured %}
+      <a class="gallery-preview__item" href="{{ '/gallery/' | relative_url }}">
+        <img src="{{ item.thumb | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy">
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include cta-contact.html %}

@@ -1,0 +1,105 @@
+- image: "/pics/IMG_20210819_195853.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_195853.jpg"
+  alt: "Жена пред учебни материали в зала"
+  width: 480
+  height: 640
+- image: "/pics/IMG_4019.JPG"
+  thumb: "/pics/thumbs/IMG_4019.JPG"
+  alt: "Жена държи сертификат на открито"
+  width: 427
+  height: 640
+- image: "/pics/IMG_20210819_201604.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_201604.jpg"
+  alt: "Група пред сграда"
+  width: 640
+  height: 480
+- image: "/pics/IMG_20210610_173945.jpg"
+  thumb: "/pics/thumbs/IMG_20210610_173945.jpg"
+  alt: "Жена пише на бяла дъска"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210610_173957.jpg"
+  thumb: "/pics/thumbs/IMG_20210610_173957.jpg"
+  alt: "Хора в учебна зала"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210610_174105.jpg"
+  thumb: "/pics/thumbs/IMG_20210610_174105.jpg"
+  alt: "Учебник по счетоводство и пособия на маса"
+  featured: true
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210610_174522.jpg"
+  thumb: "/pics/thumbs/IMG_20210610_174522.jpg"
+  alt: "Жена пише в тетрадка"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210610_174908.jpg"
+  thumb: "/pics/thumbs/IMG_20210610_174908.jpg"
+  alt: "Жена пред клас"
+  width: 480
+  height: 640
+- image: "/pics/IMG_0015.JPG"
+  thumb: "/pics/thumbs/IMG_0015.JPG"
+  alt: "Група в пещера"
+  width: 640
+  height: 427
+- image: "/pics/IMG_0016.JPG"
+  thumb: "/pics/thumbs/IMG_0016.JPG"
+  alt: "Участници в пещера"
+  featured: true
+  width: 640
+  height: 427
+- image: "/pics/IMG_0237.JPG"
+  thumb: "/pics/thumbs/IMG_0237.JPG"
+  alt: "Група в професионална кухня"
+  featured: true
+  width: 640
+  height: 427
+- image: "/pics/IMG_20210819_182606.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_182606.jpg"
+  alt: "Папки с документи"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210819_182941.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_182941.jpg"
+  alt: "Две жени работят на лаптопи"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210819_184733.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_184733.jpg"
+  alt: "Учебни материали в близък план"
+  width: 640
+  height: 480
+- image: "/pics/IMG_20210819_185545.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_185545.jpg"
+  alt: "Три жени работят на лаптопи в зала"
+  width: 480
+  height: 640
+- image: "/pics/IMG_20210819_200746.jpg"
+  thumb: "/pics/thumbs/IMG_20210819_200746.jpg"
+  alt: "Група в учебна зала"
+  featured: true
+  width: 640
+  height: 480
+- image: "/pics/IMG_0268.JPG"
+  thumb: "/pics/thumbs/IMG_0268.JPG"
+  alt: "Хора подреждат храна на маса"
+  width: 640
+  height: 427
+- image: "/pics/STA61130.JPG"
+  thumb: "/pics/thumbs/STA61130.JPG"
+  alt: "Жена работи на бюро с компютър"
+  width: 480
+  height: 640
+- image: "/pics/STA62132.JPG"
+  thumb: "/pics/thumbs/STA62132.JPG"
+  alt: "Тъкане на стан"
+  featured: true
+  width: 640
+  height: 480
+- image: "/pics/STA63027.JPG"
+  thumb: "/pics/thumbs/STA63027.JPG"
+  alt: "Група на открито в градина"
+  width: 640
+  height: 480
