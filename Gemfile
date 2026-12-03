@@ -1,4 +1,9 @@
 source "https://rubygems.org"
 
-gem "jekyll", "~> 4.1"
-gem "alembic-jekyll-theme", "~> 4.1"
+gem "jekyll", "~> 4.3"
+gem "csv"
+
+group :jekyll_plugins do
+  gem "jekyll-seo-tag", "~> 2.8"
+  gem "jekyll-sitemap", "~> 1.4"
+end

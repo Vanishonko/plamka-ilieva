@@ -1,0 +1,8 @@
+<ol class="program-list {{ include.class }}">
+  {%- for program in site.data.programs %}
+  <li class="program">
+    <span class="program__num" aria-hidden="true">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
+    <span class="program__name">{{ program }}</span>
+  </li>
+  {%- endfor %}
+</ol>

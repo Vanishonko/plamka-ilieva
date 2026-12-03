@@ -1,0 +1,54 @@
+{%- assign schedule = site.data.voucher_schedule -%}
+{%- if schedule and schedule.groups.size > 0 %}
+<div class="schedule wide">
+  <div class="schedule__toolbar">
+    <p class="schedule__count"><strong>{{ schedule.rows.size }}</strong> обучения в графика</p>
+    <a class="btn btn--ghost btn--small" href="{{ '/assets/tablica.csv' | relative_url }}" download>
+      {% include icon.html name="download" %}
+      <span>Изтеглете графика (CSV)</span>
+    </a>
+  </div>
+
+  {%- for group in schedule.groups %}
+  <section class="schedule-group" aria-labelledby="schedule-group-{{ forloop.index }}">
+    <div class="schedule-group__head">
+      <h3 id="schedule-group-{{ forloop.index }}">{{ group.type }}</h3>
+      <span class="schedule-group__count">{{ group.rows.size }} обучения</span>
+    </div>
+
+    <div class="schedule-grid">
+      {%- for row in group.rows %}
+      <article class="schedule-card">
+        <div class="schedule-card__head">
+          <span class="schedule-card__num">№ {{ row.number }}</span>
+          <h4 class="schedule-card__title">{{ row.course | escape }}</h4>
+        </div>
+
+        <dl class="schedule-card__meta">
+          <div>
+            <dt>Форма</dt>
+            <dd>{{ row.form | escape }}</dd>
+          </div>
+          <div>
+            <dt>Място</dt>
+            <dd>{{ row.place | escape }}</dd>
+          </div>
+          <div>
+            <dt>Период</dt>
+            <dd>{{ row.period | escape }}</dd>
+          </div>
+        </dl>
+
+        <details class="schedule-card__details">
+          <summary>Изучавани модули</summary>
+          <p>{{ row.modules | escape }}</p>
+        </details>
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endfor %}
+</div>
+{%- else %}
+<p>Графикът не е наличен в момента. <a href="{{ '/assets/tablica.csv' | relative_url }}">Изтеглете таблицата в CSV формат</a>.</p>
+{%- endif %}
